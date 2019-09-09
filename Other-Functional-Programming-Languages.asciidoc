@@ -1,0 +1,29 @@
+:sectnums:
+:sectlinks:
+
+= Table of Contents
+
+* <<#lambda-calculus>>
+
+
+== Lambda-Calculus
+** developed in 1935 by Alonzo Church, one of the fathers of computers
+** first 'programming language'
+** very abstract mathematical language
+** maOther Functional Programming Languages
+in objects are functions in the mathematical sense
+
+
+== Lisp (1958) 
+
+2nd proper programming language after Fortran
+modern derivative languages: Scheme and Closjure (2007, runns on JVM)
+
+== Haskell
+
+== ML - MetaLanguage (1973) 
+
+modern family member F# (Microsoft .NET, multi-paradigm i.e. not just functional, also imperative features)
+
+== Spark
+
