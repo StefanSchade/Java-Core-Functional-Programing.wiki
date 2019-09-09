@@ -1,0 +1,45 @@
+== Implementing `Runnable` with a lambda 
+
+Lambda expressions are a compact syntax to implementing Functional Interfaces. Thus they are an alternative to anonymous classes.
+
+.The `run()` method can be implemented without even mentioning it, as Functional Interfaces have only one abstract method 
+[source,java]
+----
+  Runnable r = () -> {
+            System.out.println("A compact runnable");
+        };
+    Thread t = new Thread(r);
+----
+
+.The interface `Runnable` does not need to be specified, it is inferrable from the context i.e. the constructor signature: `Thread(Runnable r)`. The braces can be omitted since there is only one statement in the body of the lambda.
+[source,java]
+----
+ Thread t = new Thread(() -> System.out.println("An implicit Runnable without braces!"));
+----
+
+== Syntax of a lambda expression
+
+.The syntax of a lambda expression:
+[source,java]
+----
+ FunctionalInterface myImplementation = (Arg) -> {codeblock; return returnvalue};
+----
+
+* *FunctionalInterface:* The context helps the compiler to infer the type of the interface.
+* *myImplementation:* The lambda can be assigned to an instance, it might also be part of a return-statement or an argument of a method or a consturctor.
+* *instance:* The Argument List .
+
+ helps the compiler to infer the type of the interface.
+ 
+
+//        parameters:
+//
+//        (int a, int b)
+//        (a)
+//        ()
+//        a
+//
+//         body:
+
+//        {block}
+//        expr
