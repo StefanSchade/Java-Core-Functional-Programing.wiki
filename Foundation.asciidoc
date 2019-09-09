@@ -1,20 +1,45 @@
 :sectnums:
 :sectlinks:
 
+The main principle of Functional Programing is, not to use traditional loops as in imperative languages:
 
+.Imperative Implementation: stateful with loops and variables
+[source,java]
+----
+public static int statefulSumOfArrayEntries(int[] array) {
+        int sum = 0;
+        for (int i = 0; i < array.length; i++) {
+            sum += array[i];
+        }
+        return sum;
+    }
+----
 
-* Principle of Functional Programing is, not use traditional loops
-* -> Benefits in parallel computing
-* whole program of a functional language is a composition of functions
-* composition instead of communication f(g(a), h(b), g(c))
-* stateless functions g and h can be evaluated in any order
-** even in parallel
-** communication ONLY through return values
-** no race conditions, synchronisation etc.
-** much simpler than mutithreading
-** input -> output (always the same), function is stateless, aka purety,
-**  absence of side effects, referential transparency, Pure functions
-*** => no state => no variables
-*** => no memory, no assignments, no loops
+.Functional Implementation by recursion: stateless, no loops
+[source,java]
+----
+    public static int statelessSumOfArrayEntries(final int[] array, final int start) {
+        if (start >= array.length) {
+            return 0;
+        } else {
+            return array[start] + statelessSum(array, start + 1);
+        }
+    }
+----
 
-* How can we program without loops -> Example
+* A program in a functional language is a composition of functions
+* composition instead of communication f(g(a), h(b), g(c)) - communication *only* through return
+* stateless functions g and h can be evaluated in any order, even in parallel
+** no race condition
+** no need for synchronisation
+** much simpler than multithreading
+=> Benefits in parallel computing
+
+Same imput always yields the same output
+
+* function is stateless
+* function is *pure*
+* absence of side effects
+* referential transparency
+no state => no variables => no memory => no assignments => no loops
+
