@@ -1,0 +1,20 @@
+:sectnums:
+:sectlinks:
+
+
+
+* Principle of Functional Programing is, not use traditional loops
+* -> Benefits in parallel computing
+* whole program of a functional language is a composition of functions
+* composition instead of communication f(g(a), h(b), g(c))
+* stateless functions g and h can be evaluated in any order
+** even in parallel
+** communication ONLY through return values
+** no race conditions, synchronisation etc.
+** much simpler than mutithreading
+** input -> output (always the same), function is stateless, aka purety,
+**  absence of side effects, referential transparency, Pure functions
+*** => no state => no variables
+*** => no memory, no assignments, no loops
+
+* How can we program without loops -> Example
