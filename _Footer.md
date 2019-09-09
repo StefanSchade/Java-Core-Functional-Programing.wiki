@@ -1,0 +1,8 @@
+General Java:
+
+. https://www.udemy.com/java-the-complete-java-developer-course/[Java Programming Masterclass] https://www.udemy.com/java-the-complete-java-developer-course/#instructor-1[(Tim Buchalka, Udemy)] 2019
+
+Functional Programming:
+
+. https://www.udemy.com/course/functional-programming-with-streams-in-java-9/[_Functional Programming with Streams in Java 9_] https://www.udemy.com/user/packtpublishing/[(packt, Udemy)] 2017
+
