@@ -43,3 +43,18 @@ Lambda expressions are a compact syntax to implementing Functional Interfaces. T
 
 //        {block}
 //        expr
+x
+
+== Method References Subramaniam (VenSub2018 44:50)
+
+
+Method References and Lambda Expressions
+
+* parameter as an argument
+* parameter as an argument to a static method
+* parameter as target
+
+
+
+
+
