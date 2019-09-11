@@ -96,7 +96,14 @@ or with a method reference (see method reference chapter)
 
 [source,java]
 ----
+staff.sort(Comparator.comparing(Employee::getName));
+----
 
+or
+
+[source,java]
+----
+staff.sort(Comparator.comparing(Employee::getSalary));
 ----
 
 
