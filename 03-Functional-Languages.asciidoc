@@ -6,24 +6,49 @@
 * <<#lambda-calculus>>
 
 
-== Lambda-Calculus
-** developed in 1935 by Alonzo Church, one of the fathers of computers
-** first 'programming language'
-** very abstract mathematical language
-** maOther Functional Programming Languages
+== Lambda-Calculus (1935)
+* developed in 1935 by Alonzo Church, one of the fathers of computers
+* first 'programming language'
+* very abstract mathematical language
+* maOther Functional Programming Languages
 in objects are functions in the mathematical sense
 
 
 == Lisp (1958) 
 
 2nd proper programming language after Fortran
-modern derivative languages: Scheme and Closjure (2007, runns on JVM)
+modern derivative languages:
+
+=== Modern Derivative Languages
+
+* Scheme
+* Closjure, 2007 (JVM Language)
 
 == Haskell
 
 == ML - MetaLanguage (1973) 
 
 modern family member F# (Microsoft .NET, multi-paradigm i.e. not just functional, also imperative features)
+
+== Erlang (1987)
+
+* developed in 1987 by Joe Armstrong et al. for Ericson
+* Named after the Danish mathematician Agner Krarup Erlang
+
+=== Erlang based software and its use
+
+* ejabberd Server
+** Facebook
+** GMX
+* Mnesia - distributed database system
+**..
+* SimpleDB
+** AWS
+
+also:
+
+* https://github.blog/2009-10-20-introducing-bert-and-bert-rpc/[GitHub]
+* https://blog.whatsapp.com/170/EINE-MILLION%21[WhatsApp]
 
 == Spark
 

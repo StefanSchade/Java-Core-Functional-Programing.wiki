@@ -1,4 +1,4 @@
-== Implementing `Runnable` with a lambda 
+== Introduciing Lambdas with the example of a `Runnable` implementation
 
 Lambda expressions are a compact syntax to implementing Functional Interfaces. Thus they are an alternative to anonymous classes.
 
@@ -45,15 +45,70 @@ Lambda expressions are a compact syntax to implementing Functional Interfaces. T
 //        expr
 x
 
-== Method References Subramaniam (VenSub2018 44:50)
 
+== Comparator example
+
+(https://howtodoinjava.com/java8/using-comparator-becomes-easier-with-lambda-expressions-java-8/)
+
+https://github.com/StefanSchade/Java-Core-Functional-Programing/blob/master/src/Lambdas/ComparatorExample.java[compare this source]
+
+Imagine a collection with multiple entries of type `Employee`, which is a simple class with a the fields `String name`
+ and `int salary`
+
+[source,java]
+----
+   List<Employee> staff = new ArrayList<>();
+         staff.add(new Employee(1000, "Mike"));
+         staff.add(new Employee(2000, "John"));
+         staff.add(new Employee(1200, "Susan"));
+         staff.add(new Employee(1300, "Megan"));
+         ...
+----
+
+If you want to sort the List, you can do it by defining a Comparator, traditionally as an inner class.
+
+[source,java]
+----
+Collections.sort(staff, new Comparator<Employee>() {
+            @Override
+            public int compare(Employee employee1, Employee employee2) {
+                return employee1.getName().compareTo(employee2.getName());
+            }
+        });
+----
+
+There is a lot of clutter in this code block, you are just interested in the line of the return statement, the rest is
+clutter. So remove it (and add the -> keyword and the arguments in paranthasis) to rewrite it as a
+
+[source,java]
+----
+Collections.sort(staff,(e1, e2) -> e1.getName().compareTo(e2.getName()));
+----
+
+An even simpler way to sort:
+
+[source,java]
+----
+staff.sort(Comparator.comparing(e -> e.getName()));
+----
+
+or with a method reference (see method reference chapter)
+
+[source,java]
+----
+
+----
+
+
+The JVM implementation is different for lambdas that for inner classes. There are no inner class files
+
+== Method References Subramaniam (VenSub2018 44:50)
 
 Method References and Lambda Expressions
 
 * parameter as an argument
 * parameter as an argument to a static method
 * parameter as target
-
 
 
 
