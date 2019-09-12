@@ -19,6 +19,13 @@
 * https://www.youtube.com/watch?v=wOks4LW6I24[_Java 8 best practices_] (Stephen Colebourne) 2016
 * https://www.youtube.com/watch?v=U_NgcAg7jyY[_Functional to Reactive_] (Venkat Subramaniam ) 2018
 * https://www.youtube.com/watch?v=0hQvWIdwnw4[_Parallel and Asynchronous Programming with Streams and CompletableFuture_] (Venkat Subramaniam) [[VenSubParallel2018]]
+* https://cr.openjdk.java.net/~briangoetz/lambda/lambda-translation.html[Lambda Translation] (Venkat Subramaniam) [[VenSubParallel2018]]
+
+
+https://cr.openjdk.java.net/~briangoetz/lambda/lambda-translation.html
+
+
+
 
 ---
 

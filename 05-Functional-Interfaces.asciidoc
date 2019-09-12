@@ -1,1 +1,12 @@
-...
+=== Example 2: Implementing Functional Interface "Function"
+
+ Introducing The "Function" FI: (Similar to mathematical function from set S to set T)
+
+.The Functional Interface "Function" is similar to mathematical function from Set S to Set T
+[source, java]
+----
+@FunctionalInterface
+interface Function<S,T> {
+    T apply(S s);
+}
+----

@@ -1,7 +1,7 @@
 :sectnums:
 :sectlinks:
 
-= Table of Contents
+== Table of Contents
 
 * <<#lambda-calculus,Lambda-Calculus>>
 * <<#lisp-1958,Lisp>>

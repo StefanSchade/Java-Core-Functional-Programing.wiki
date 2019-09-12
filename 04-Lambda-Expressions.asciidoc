@@ -6,7 +6,17 @@ ifdef::env-github[]
 :warning-caption: :warning:
 endif::[]
 
-== Introduciing Lambdas with the example of a `Runnable` implementation
+== Table of Contents
+
+* <<#interface-implementation-with-lambdas-example-runnable,Interface Implementation with Lambdas>>
+* <<#lambda-syntax,Lambda Syntax>>
+* <<#example-sorting-collections-with-cmparator,Example: Sorting Collections with Comparator>>
+* <<#why-lambdas-should-not-have-multiple-lines,Why Lambdas should not have multiple lines>>
+* <<#method-references,Method References>>
+* <<#,I>>
+* <<#,I>>
+
+== Fuctional Interface Implementation with Lambdas (Example Runnable)
 
 Lambda expressions are a compact syntax to implementing Functional Interfaces. Thus they are an alternative to anonymous classes.
 
@@ -25,7 +35,7 @@ Lambda expressions are a compact syntax to implementing Functional Interfaces. T
  Thread t = new Thread(() -> System.out.println("An implicit Runnable without braces!"));
 ----
 
-== Syntax of a lambda expression
+== Lambda Syntax
 
 .The syntax of a lambda expression:
 [source,java]
@@ -64,7 +74,7 @@ The Arguments can be written as
 the last notation is only possible if there is only one argument
 
 
-== Comparator example
+== Example: Sorting Collections with Comparator
 
 (https://howtodoinjava.com/java8/using-comparator-becomes-easier-with-lambda-expressions-java-8/)
 
@@ -138,7 +148,9 @@ no curly braces antipattern
 * bad to read
 * duplication of tools
 
-== Method References Subramaniam (VenSub2018 44:50)
+== Method References
+
+=== Introducing MR by example
 
 Method references can replace lambdas in the most simple cases (glue code)
 
@@ -149,7 +161,7 @@ Using internal iteration on a `Collection`
 List<Integer> numbers = Arrays.asList(1, 2, 3, 4, 5, 6, 7, 8, 9, 10);
 ----
 
-=== instance methods
+==== parameter argument for instance methods
 
 we can use a lambda to pass the elements to an instance method
 
@@ -158,14 +170,14 @@ we can use a lambda to pass the elements to an instance method
 numbers.forEach((Integer value) -> System.out.println(value));
 ----
 
-Note that `System.out` is an object, so `println` is an instance method. With method references, this is written as>
+Note `System.out` is an object, `println` is an instance method. Rewrite with method references:
 
 [source,java]
 ----
 numbers.forEach(System.out::println);
 ----
 
-=== static methods
+==== parameter argument for static methods
 
 We can also pass the value to a **static method** using a lambda expression
 
@@ -199,7 +211,7 @@ We get an Error. The reason is, that toString is ambiguous because there are two
 
 WARNING: a lambda can only be replaced by a method reference, if the method signature is unique
 
-In this case there is the possibility to use the funciton `valueOf` instead
+In this case there is the possibility to use the method `valueOf` instead
 
 [source,java]
 ----
@@ -210,15 +222,14 @@ In this case there is the possibility to use the funciton `valueOf` instead
 
 So now we did use a method reference to replace a lambda call on a **static method**
 
-===
+IMPORTANT: Syntax  for static and  instance method reference is the same, you have to know the library
 
+==== pararameter target for method
 
 [source,java]
 ----
 numbers.forEach((Integer value) -> System.out.println(value));
 ----
-
-
 
 * you recieve an argument, you want to not alter it but pass through
 
@@ -227,14 +238,57 @@ Method references can not replace lambdas
 * If there is any processing of the parameter (add, double, call a function)
 * If there is any ambiguity of the method (`Integer::toString` -> overwritten, use `Integer::valueOf` instead)
 
+=== Theory
+
+.Method References in Java
+|====
+|        Method call (invocation                            |   Employee.getMaxSalary
+|        Static method		                    			|   Employee::getMaxSalary
+|        Instance method, unspecified instance	        	|   Employee::getSalary
+|        Instance method, specified instance		        |   mike::getSalary
+|        Constructor                                        |   Employee::new
+|        Instance method of super-class	                    |   super::foo
+|        Array constructor                                  |   A[]::new
+|                                                           |
+|====
+
+Method references have no intrinsic type
+* Type inference process is required, Type must be a functional reference
+* Context must provide information to identify a unique functional interface
+
+That means context can be: (equivalent to Lambdas)
+
+|===
+|RHS of assignment                               |Consumer<String> = Class::Method
+|Actual parameter of a method or constructor     |new Thread (Class::Method)
+|Argument of "return"                            |return Class::Method
+|Argument of a cast                              |(Consumer<String> Class::Method)
+|===
 
 
-Method References and Lambda Expressions
+=== Example: No intrinsic type for Method Reference
 
-* parameter as an argument
-* parameter as an argument to a static method
-* parameter as target
+.implementing Supplier Interface with Method Reference
+[source, java]
+-----
+Supplier<Thread> s1 = Thread::currentThread;
+-----
 
+There is nothing special about the `Suppier` interface, it is possible to use a custom interface definition. Conditions:
 
+ * one abstract method
+ * and return type `Thread`
+ * one argument
 
+[source, java]
+-----
+interface ThreadSupplier {
+        Thread giveMeAThreas();
+    }
+...
+ThreadSupplier s2 = Thread::currentThread;
+-----
+
+so it is possible to assign `Thread::currentThread` to different Types (Supplier<Thread>, ThreadSupplier) this
+illustrates that there is **no intrinsic type**.
 
