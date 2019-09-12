@@ -145,56 +145,56 @@ Method references can replace lambdas in the most simple cases (glue code)
 Using internal iteration on a `Collection`
 
 [source,java]
----
+----
 List<Integer> numbers = Arrays.asList(1, 2, 3, 4, 5, 6, 7, 8, 9, 10);
----
+----
 
 === instance methods
 
 we can use a lambda to pass the elements to an instance method
 
 [source,java]
----
+----
 numbers.forEach((Integer value) -> System.out.println(value));
----
+----
 
 Note that `System.out` is an object, so `println` is an instance method. With method references, this is written as>
 
 [source,java]
----
+----
 numbers.forEach(System.out::println);
----
+----
 
 === static methods
 
 We can also pass the value to a **static method** using a lambda expression
 
 [source,java]
----
+----
         numbers.stream()
                 .map(e -> Integer.toString(e))
                 .forEach(System.out::println);
----
+----
 
 If we try to convert this to a method reference like this
 
 [source,java]
----
+----
         numbers.stream()
                 .map(e -> Integer.toString(e))
                 .forEach(System.out::println);
----
+----
 
 We get an Error. The reason is, that toString is ambiguous because there are two method signatures in the Class Integer:
 
 [source,java]
----
+----
     public static String toString(int i)
 
     and
 
     public static String toString(int i, int radix)
----
+----
 
 
 WARNING: a lambda can only be replaced by a method reference, if the method signature is unique
@@ -202,11 +202,11 @@ WARNING: a lambda can only be replaced by a method reference, if the method sign
 In this case there is the possibility to use the funciton `valueOf` instead
 
 [source,java]
----
+----
         numbers.stream()
                 .map(e -> Integer.toString(e))
                 .forEach(System.out::valueOf);
----
+----
 
 So now we did use a method reference to replace a lambda call on a **static method**
 
@@ -214,9 +214,9 @@ So now we did use a method reference to replace a lambda call on a **static meth
 
 
 [source,java]
----
+----
 numbers.forEach((Integer value) -> System.out.println(value));
----
+----
 
 
 
