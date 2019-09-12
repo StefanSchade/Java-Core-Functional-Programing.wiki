@@ -3,12 +3,20 @@
 
 = Table of Contents
 
-* <<#lambda-calculus>>
+* <<#lambda-calculus,Lambda-Calculus>>
+* <<#lisp-1958,Lisp>>
+* <<#modern-derivative-languages,Scheme>>
+* <<#modern-derivative-languages,Closjure>>
+* <<#haskel,Haskel>>
+* <<#erlang,Erlang>>
+* <<#lisp,Lisp>>
 
 
 == Lambda-Calculus (1935)
-* developed in 1935 by Alonzo Church, one of the fathers of computers
-* first 'programming language'
+* developed by Alonzo Church (1903–1995)
+** one of the fathers of computers
+** PhD tutor of Alan Turing (Princeton, 1938/39)
+* LC considered first 'programming language'
 * very abstract mathematical language
 * maOther Functional Programming Languages
 in objects are functions in the mathematical sense
@@ -17,7 +25,6 @@ in objects are functions in the mathematical sense
 == Lisp (1958) 
 
 2nd proper programming language after Fortran
-modern derivative languages:
 
 === Modern Derivative Languages
 
@@ -50,5 +57,10 @@ also:
 * https://github.blog/2009-10-20-introducing-bert-and-bert-rpc/[GitHub]
 * https://blog.whatsapp.com/170/EINE-MILLION%21[WhatsApp]
 
-== Spark
 
+== Scala
+
+* multi-paradigm language combining imperative and functional programing
+* JVM language
+
+== Spark

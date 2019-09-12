@@ -1,3 +1,11 @@
+ifdef::env-github[]
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+endif::[]
+
 == Introduciing Lambdas with the example of a `Runnable` implementation
 
 Lambda expressions are a compact syntax to implementing Functional Interfaces. Thus they are an alternative to anonymous classes.
@@ -22,28 +30,38 @@ Lambda expressions are a compact syntax to implementing Functional Interfaces. T
 .The syntax of a lambda expression:
 [source,java]
 ----
- FunctionalInterface myImplementation = (Arg) -> {codeblock; return returnvalue};
+ context instanceName = (arguments) -> {body; return returnvalue};
 ----
 
-* *FunctionalInterface:* The context helps the compiler to infer the type of the interface.
-* *myImplementation:* The lambda can be assigned to an instance, it might also be part of a return-statement or an argument of a method or a consturctor.
-* *instance:* The Argument List .
+* **context:** compiler needs context to infer a Functional Interface, in this case the declaration.
+* **instanceName:** lambda can be assigned to an instance implementing the functional interface, it might also be part of a return-statement or an argument of a method or a consturctor.
+* **arguments:** argument list
+* **body** one statement or codeblock equivalent to the body of the abstract method of the interface implementation.
+* **returnvalue** returns the result of the lambda can be omitted if body only consists of one statement, but in this case no curly brackets
 
- helps the compiler to infer the type of the interface.
- 
+helps the compiler to infer the type of the interface.
 
-//        parameters:
-//
-//        (int a, int b)
-//        (a)
-//        ()
-//        a
-//
-//         body:
+=== context
 
-//        {block}
-//        expr
-x
+Context must contain enough information to identify the receiving functional interface:
+
+|===
+|RHS of assignment                               |Consumer<String> = lambda
+|Actual parameter of a method or constructor     |new Thread (lambda)
+|Argument of "return"                            |return lambda
+|Argument of a cast                              |(Consumer<String> lambda)
+|===
+
+
+=== Argument List
+
+The Arguments can be written as
+
+* (int a, int b)
+* (a)
+* ()
+* a
+the last notation is only possible if there is only one argument
 
 
 == Comparator example
@@ -92,7 +110,7 @@ An even simpler way to sort:
 staff.sort(Comparator.comparing(e -> e.getName()));
 ----
 
-or with a method reference (see method reference chapter)
+or with a method reference (see method reference chapter) and a function
 
 [source,java]
 ----
@@ -109,7 +127,107 @@ staff.sort(Comparator.comparing(Employee::getSalary));
 
 The JVM implementation is different for lambdas that for inner classes. There are no inner class files
 
+== Why Lambdas should not have multiple lines
+
+(VenSub2018 44:50)
+
+no curly braces antipattern
+
+* code noisy and ugly -> Way to tell us "do not do it"
+* bad to test
+* bad to read
+* duplication of tools
+
 == Method References Subramaniam (VenSub2018 44:50)
+
+Method references can replace lambdas in the most simple cases (glue code)
+
+Using internal iteration on a `Collection`
+
+[source,java]
+---
+List<Integer> numbers = Arrays.asList(1, 2, 3, 4, 5, 6, 7, 8, 9, 10);
+---
+
+=== instance methods
+
+we can use a lambda to pass the elements to an instance method
+
+[source,java]
+---
+numbers.forEach((Integer value) -> System.out.println(value));
+---
+
+Note that `System.out` is an object, so `println` is an instance method. With method references, this is written as>
+
+[source,java]
+---
+numbers.forEach(System.out::println);
+---
+
+=== static methods
+
+We can also pass the value to a **static method** using a lambda expression
+
+[source,java]
+---
+        numbers.stream()
+                .map(e -> Integer.toString(e))
+                .forEach(System.out::println);
+---
+
+If we try to convert this to a method reference like this
+
+[source,java]
+---
+        numbers.stream()
+                .map(e -> Integer.toString(e))
+                .forEach(System.out::println);
+---
+
+We get an Error. The reason is, that toString is ambiguous because there are two method signatures in the Class Integer:
+
+[source,java]
+---
+    public static String toString(int i)
+
+    and
+
+    public static String toString(int i, int radix)
+---
+
+
+WARNING: a lambda can only be replaced by a method reference, if the method signature is unique
+
+In this case there is the possibility to use the funciton `valueOf` instead
+
+[source,java]
+---
+        numbers.stream()
+                .map(e -> Integer.toString(e))
+                .forEach(System.out::valueOf);
+---
+
+So now we did use a method reference to replace a lambda call on a **static method**
+
+===
+
+
+[source,java]
+---
+numbers.forEach((Integer value) -> System.out.println(value));
+---
+
+
+
+* you recieve an argument, you want to not alter it but pass through
+
+Method references can not replace lambdas
+
+* If there is any processing of the parameter (add, double, call a function)
+* If there is any ambiguity of the method (`Integer::toString` -> overwritten, use `Integer::valueOf` instead)
+
+
 
 Method References and Lambda Expressions
 
