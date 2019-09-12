@@ -20,12 +20,9 @@
 * https://www.youtube.com/watch?v=U_NgcAg7jyY[_Functional to Reactive_] (Venkat Subramaniam ) 2018
 * https://www.youtube.com/watch?v=0hQvWIdwnw4[_Parallel and Asynchronous Programming with Streams and CompletableFuture_] (Venkat Subramaniam) [[VenSubParallel2018]]
 * https://cr.openjdk.java.net/~briangoetz/lambda/lambda-translation.html[Lambda Translation] (Venkat Subramaniam) [[VenSubParallel2018]]
-
-
-https://cr.openjdk.java.net/~briangoetz/lambda/lambda-translation.html
-
-
-
+* https://docs.oracle.com/javase/tutorial/java/javaOO/lambdaexpressions.html[Oracle's official tutorial on Lambdas]
+* https://docs.oracle.com/javase/tutorial/java/javaOO/methodreferences.html[Oracle's official tutorial on MethodReferences]
+* https://docs.oracle.com/javase/tutorial/java/javaOO/whentouse.html[Oracle's advice when to use lambdas and nested classes]
 
 ---
 

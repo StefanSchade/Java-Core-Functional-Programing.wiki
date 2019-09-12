@@ -1,3 +1,13 @@
+
+
+=== The Functional Interfaces in `java.util.function`
+
+Oracle's specification of the interfaces can be
+found link:https://docs.oracle.com/javase/8/docs/api/java/util/function/package-summary.html[here]
+
+
+
+
 === Example 2: Implementing Functional Interface "Function"
 
  Introducing The "Function" FI: (Similar to mathematical function from set S to set T)

@@ -63,15 +63,24 @@ Context must contain enough information to identify the receiving functional int
 |===
 
 
-=== Argument List
+=== arguments
 
-The Arguments can be written as
+The argument list can be written as
 
 * (int a, int b)
 * (a)
 * ()
 * a
+
 the last notation is only possible if there is only one argument
+
+=== body
+
+The body consists of the
+
+=== returnvalue
+
+
 
 
 == Example: Sorting Collections with Comparator
