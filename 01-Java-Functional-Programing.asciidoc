@@ -2,6 +2,7 @@
 
 * https://github.com/StefanSchade/Java-Core-Functional-Programing/wiki/02-Foundation[Foundation]
 * https://github.com/StefanSchade/Java-Core-Functional-Programing/wiki/03-Functional-Languages[Other Functional Languages]
-* https://github.com/StefanSchade/Java-Core-Functional-Programing/wiki/04-Lambda-Expressions[Lambda Expressions]
+* https://github.com/StefanSchade/Java-Core-Functional-Programing/wiki/Lambda-Expressions[Lambda Expressions]
 * https://github.com/StefanSchade/Java-Core-Functional-Programing/wiki/05-Functional-Interfaces[Functional Interfaces]
 * https://github.com/StefanSchade/Java-Core-Functional-Programing/wiki/06-Streams[Streams]
+* https://github.com/StefanSchade/Java-Core-Functional-Programing/wiki/Method-References[Method References]
