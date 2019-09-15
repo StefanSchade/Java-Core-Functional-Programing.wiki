@@ -1,4 +1,4 @@
-image::https://github.com/StefanSchade/StefanSchade/blob/master/images/java2.jpg[link="www.google.com"]
+image::https://github.com/StefanSchade/StefanSchade/blob/master/images/java2.png[link="www.google.com"]
 
 image::https://github.com/StefanSchade/StefanSchade/blob/master/images/StefanSchade_01_TransparentBG.png[link="https://stefanschade.github.io/StefanSchade/"]
 
