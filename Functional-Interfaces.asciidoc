@@ -148,6 +148,7 @@ interface Predicate<T> {
 = Functional Interfaces for primitive Type
 
 To avoid performance impact of autoboxing, there are interfaces dedicated to the primitive types
+avoid overhead of WrapperClasses
 
 * int, long, double
 * in one case boolean
