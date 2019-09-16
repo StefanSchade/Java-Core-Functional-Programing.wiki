@@ -51,3 +51,13 @@ Consumer<String> both     = screener.andThen(logger);
 both.accept("Program started"); // This will go to both file and screen.
 ----
 
+== Function
+
+* apply two functions sequentially 
+* given two functions f: A->B and g:B->C
+
+
+|====
+|f.andThen(g) | computes g(f(x)) | type A->C |
+|g.compose(f) | computes g(f(x)) | type A->C |
+|====
