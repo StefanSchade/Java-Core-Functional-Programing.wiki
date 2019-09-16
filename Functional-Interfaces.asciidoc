@@ -114,6 +114,26 @@ see method references example
 
 Interfaces were already introduces
 
+* Represents a property that some objects have
+* use with the following method of Interface Collection<T>
+
+.
+[source, java]
+----
+boolean removeIf(Predicate<T> p)
+----
+
+* also used for `filter`operation in streams
+* functional interface
+.
+[source, java]
+-----
+interface Predicate<T> {
+    boolean test(T t)
+}
+
+= Functional Interfaces for primitive Type
+
 
 
 
