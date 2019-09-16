@@ -36,25 +36,26 @@ interface Callable<V> {
 
 * Use with the following method of ExecutorService interface
 
-.
+=== ActionListener
+
+* Represents Call-Back Function for a UI Event
+
+* Use with the following method of ExecutorService interface
+
 [source, java]
 ----
 <V> Future<V> submit (Callable<V> task)
 ----
 
+=== ActionListener
 
-.
-[source, java]
-----
-----
+=== Comparable
 
+* objects implementing this have to have instance fields (not a pure function)
 
-.
-[source, java]
-----
-----
+=== Comparator
 
-
+* pure
 
 
 == Java 8
