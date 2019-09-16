@@ -3,6 +3,7 @@
 
 Some Functional Interfaces provide default Metods that combine objects into more complex functions:
 
+
 * Predicate
 * Consumer
 * Function
@@ -85,9 +86,9 @@ Function<Employee, Character>  getFistLetter     = getName.andThen(getFirstLette
 .
 [source, java]
 ----
-Comparator<Employee>             byName          = Comparator.comparing(Employee::getName);
-Comparator<Employee>             bySalary        = Comparator.comparingInt(Employee::getName);
+Comparator<Employee>    byName                  = Comparator.comparing(Employee::getName);
+Comparator<Employee>    bySalary                = Comparator.comparingInt(Employee::getSalary);
 
-Function<Employee, Character>  getFistLetter     = getName.andThen(getFirstLetter);
+Comparator<Employee>    firstByNameThenBySalary = byName.thenComparing(bySalary);
 ----
 
