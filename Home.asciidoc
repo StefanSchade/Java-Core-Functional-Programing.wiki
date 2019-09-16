@@ -6,5 +6,5 @@
 * https://github.com/StefanSchade/Java-Core-Functional-Programing/wiki/Method-References[Method References]
 * https://github.com/StefanSchade/Java-Core-Functional-Programing/wiki/Functional-Interfaces[Functional Interfaces]
 * https://github.com/StefanSchade/Java-Core-Functional-Programing/wiki/Composing-Functions[Composing Functions]
-* https://github.com/StefanSchade/Java-Core-Functional-Programing/wiki/Streams[Streams]
-* https://github.com/StefanSchade/Java-Core-Functional-Programing/wiki/Monads[Monads]
+* https://github.com/StefanSchade/Java-Core-Functional-Programing/wiki/Streams:-Iternal-Iterations[Streams: Internal Iterations]
+* https://github.com/StefanSchade/Java-Core-Functional-Programing/wiki/Streams:-Monads[Streams: Monads]
