@@ -56,8 +56,29 @@ both.accept("Program started"); // This will go to both file and screen.
 * apply two functions sequentially 
 * given two functions f: A->B and g:B->C
 
+2 equivalent notations
+|====
+|f.andThen(g) | computes g(f(x)) | type A->C 
+|g.compose(f) | computes g(f(x)) | type A->C 
+|====
 
-|====
-|f.andThen(g) | computes g(f(x)) | type A->C |
-|g.compose(f) | computes g(f(x)) | type A->C |
-|====
+Example: We want to get the first letter of an employees name
+.
+[source, java]
+----
+Function<Employee>             getName           = Employee::getName;
+Function<String, Character>    getFistLetter     = name -> name.CharAt(0);
+
+Function<Employee, Character>  getFistLetter     = getName.andThen(getFirstLetter);
+----
+
+
+== Comparator
+
+* Apply two Comparators lexiographically
+* i.e. 
+  . appl
+  . d
+
+
+d
