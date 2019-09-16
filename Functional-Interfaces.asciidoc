@@ -1,11 +1,63 @@
-
-
-=== The Functional Interfaces in `java.util.function`
+= The Functional Interfaces in `java.util.function`
 
 Oracle's specification of the interfaces can be
 found link:https://docs.oracle.com/javase/8/docs/api/java/util/function/package-summary.html[here]
 
+== Java 7
 
+A number of interfaces in Java 7 were compatible with the definition of Functional Interfaces (i.e. single abstract method) introduced with Java 8 
+
+* Runnable -> Multithreading
+* Callable -> Multithreading
+* ActionListener -> Multithreading
+* Comparable
+* Comparator
+
+of all these, only Comparator is a pure FI, i.e. it is intended to be implemented by stateless objects
+
+
+=== Runnable
+
+* Represents the body of a new thread
+* Use with following constructor `new Thread(Runnable runnable)`
+
+=== Callable
+
+* Represents the body of a thread returning a value
+* parametric / generic interface
+
+.
+[source, java]
+----
+interface Callable<V> {
+   V call();
+}
+----
+
+* Use with the following method of ExecutorService interface
+
+.
+[source, java]
+----
+<V> Future<V> submit (Callable<V> task)
+----
+
+
+.
+[source, java]
+----
+----
+
+
+.
+[source, java]
+----
+----
+
+
+
+
+== Java 8
 
 
 === Example 2: Implementing Functional Interface "Function"
