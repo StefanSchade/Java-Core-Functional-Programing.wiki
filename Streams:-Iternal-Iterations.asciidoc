@@ -1,1 +1,9 @@
-...
+= Stream Interface
+
+* More than 30 instance methods
+* 7 static methos
+
+https://docs.oracle.com/javase/8/docs/api/java/util/stream/package-summary.html
+
+forEach
+
