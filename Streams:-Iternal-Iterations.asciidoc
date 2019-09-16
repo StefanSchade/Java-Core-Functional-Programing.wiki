@@ -10,3 +10,7 @@ forEach
 * Build Operations
 * Intermediate Operatons
 * Terminal Operations
+
+meant to be chained
+
+example 
