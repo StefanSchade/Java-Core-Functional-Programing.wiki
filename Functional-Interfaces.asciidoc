@@ -175,7 +175,7 @@ there are equivalent interfaces for
 
 
 
-.families of FI
+.family Menbers name of the interface Type+Family e.g. INTSupplier
 [options="header"]
 |====                
 |FI Family            | Int  | Long  | Double  | Boolean | Function Type    | method
@@ -187,7 +187,20 @@ there are equivalent interfaces for
 |Predicate            |  X   |  X    |   X     |  X      | T -> boolean     | 
 |====
 
+* family Menbers name of the interface Type+Family e.g. INTSupplier
+* Don't get confused by initial Capital letter, we are talking about primitive types
+* Special situation for Functional Interface, we have 2 Types (s and T)
 
+Special case function, we have 2 Type Parameters 
+
+[options="header"]
+|====                
+|Interface | T          | Generic     | Int      | Long      | Double      | Boolean     | Function Type    | 
+|S         |            |             |          |           |             |             |                  | 
+|S         |            |             |          |           |             |             |                  | 
+|S         |            |             |          |           |             |             |                  | 
+|S         |            |             |          |           |             |             |                  |
+|====                
 
 
 
