@@ -80,6 +80,38 @@ interface Callable<V> {
 
 ==== Consumer &  Supplier
 
+see lazy evaluation
+
+==== Unary Operator
+
+* Object updater/ modifier 
+* preserves type
+* You pass it to a List to modify each object
+
+==== Binary Operator
+
+* Operation between 2 Objects returning type
+* especially useful in **reduce operations in streams**
+
+
+==== Function
+
+* Object Transformer from one type T to one type R
+* Used in Map operations of Streams
+
+Example: Key extractor
+
+. extraction of the `name` field from `Employee` class for comparison
+[source, java]
+----
+Comparator<Employee> byName = Comparator.comparing(e->e.getName());
+----
+
+see method references example
+
+
+==== Predicate
+
 Interfaces were already introduces
 
 
