@@ -99,7 +99,19 @@ see lazy evaluation
 * Object Transformer from one type T to one type R
 * Used in Map operations of Streams
 
-Example: Key extractor
+
+=== Example 2: Implementing Functional Interface "Function"
+
+.The Functional Interface "Function" is similar to mathematical function from Set S to Set T
+[source, java]
+----
+@FunctionalInterface
+interface Function<S,T> {
+    T apply(S s);
+}
+----
+
+=== Example: Key extractor
 
 . extraction of the `name` field from `Employee` class for comparison
 [source, java]
@@ -131,6 +143,7 @@ boolean removeIf(Predicate<T> p)
 interface Predicate<T> {
     boolean test(T t)
 }
+-----
 
 = Functional Interfaces for primitive Type
 
@@ -148,13 +161,3 @@ interface Predicate<T> {
 
 
 
-=== Example 2: Implementing Functional Interface "Function"
-
-.The Functional Interface "Function" is similar to mathematical function from Set S to Set T
-[source, java]
-----
-@FunctionalInterface
-interface Function<S,T> {
-    T apply(S s);
-}
-----
