@@ -1,4 +1,25 @@
-...
 
 = abc
+
+Some Functional Interfaces provide Metods that combine objects into more complex functions:
+
+* Predicate
+* Consumer
+* Function
+* Comparator
+
+These methods are handy to construct complex functions from simple lambda expressions
+
+== Predicate
+
+* Predicate FI provides composition methods for the three boolean operations: and / or / negate
+
+.
+[source, java]
+----
+Predicate<T>  a = ...; b = ...;
+Predicate<T>  c = a.and(b);
+              d = a.or(b);
+              e = a.negate;
+----
 
