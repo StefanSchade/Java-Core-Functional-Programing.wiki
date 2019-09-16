@@ -67,17 +67,34 @@ interface Callable<V> {
 === Families
 
 .families of FI
-
 [options="header"]
 |====                
-|FI Family            | Function Type   
-|Supplier             | nothing -> T    
-|Consumer             | T -> nothing    
-|Unary Operator       | T -> T   
-|Binary Operator      | T, T -> T
-|Function             | S -> T 
-|Predicate            | T -> boolean 
+|FI Family            | Function Type    | method
+|Supplier             | nothing -> T     | get
+|Consumer             | T -> nothing     | accept
+|Unary Operator       | T -> T           |
+|Binary Operator      | T, T -> T        |
+|Function             | S -> T           |
+|Predicate            | T -> boolean     | 
 |====
+
+==== Consumer &  Supplier
+
+Interfaces were already introduces
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 === Example 2: Implementing Functional Interface "Function"
 
