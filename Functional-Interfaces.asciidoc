@@ -60,6 +60,24 @@ interface Callable<V> {
 
 == Java 8
 
+* over 40 new Functional Interfaces
+* 6 families
+* meant to be targets for lambda expressions, ready to use
+
+=== Families
+
+.families of FI
+
+[options="header"]
+|====                
+|FI Family            | Function Type   
+|Supplier             | nothing -> T    
+|Consumer             | T -> nothing    
+|Unary Operator       | T -> T   
+|Binary Operator      | T, T -> T
+|Function             | S -> T 
+|Predicate            | T -> boolean 
+|====
 
 === Example 2: Implementing Functional Interface "Function"
 
