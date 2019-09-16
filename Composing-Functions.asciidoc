@@ -23,3 +23,31 @@ Predicate<T>  c = a.and(b);
               e = a.negate;
 ----
 
+== Consumer
+
+* Sequential Componsition, i.e. a Consumer that passes its arguments to another consumer
+
+.
+[source, java]
+----
+Consumer<T>   a = ...; b = ...;
+Consumer<T>   c = a.andThen(b);
+----
+
+Example objective msg to screen and file
+
+.
+[source, java]
+----
+PrintWriter writer = new PrintWriter("filename.txt");
+
+Consumer<String> logger   = writer::println;
+Consumer<String> screener = System.out::println;
+
+// combination
+
+Consumer<String> both     = screener.andThen(logger);
+
+both.accept("Program started"); // This will go to both file and screen.
+----
+
