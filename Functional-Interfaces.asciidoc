@@ -147,6 +147,48 @@ interface Predicate<T> {
 
 = Functional Interfaces for primitive Type
 
+To avoid performance impact of autoboxing, there are interfaces dedicated to the primitive types
+
+* int, long, double
+* in one case boolean
+
+Example:
+
+.
+[source, java]
+----
+interface IntBinaryOperator {
+    int applyAsInt(int a, int b)
+}
+
+...
+
+IntBinaryOperator sum = (a,b) -> a + b;
+----
+
+there are equivalent interfaces for
+
+* long
+* double
+
+=== Overview
+
+
+
+.families of FI
+[options="header"]
+|====                
+|FI Family            | Int | Long | Double | Boolean | Function Type    | method
+|Supplier             |     |      |        |         | nothing -> T     | get
+|Consumer             |     |      |        |         | T -> nothing     | accept
+|Unary Operator       |     |      |        |         | T -> T           |
+|Binary Operator      |     |      |        |         | T, T -> T        |
+|Function             |     |      |        |         | S -> T           |
+|Predicate            |     |      |        |         | T -> boolean     | 
+|====
+
+
+
 
 
 
