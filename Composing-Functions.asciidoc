@@ -77,8 +77,8 @@ Function<Employee, Character>  getFistLetter     = getName.andThen(getFirstLette
 
 * Apply two Comparators lexiographically
 * i.e. 
-  . appl
-  . d
+  . apply first comparator
+  . if first comparison is inconclusive (result 0) then apply second comparator
 
 
-d
+
