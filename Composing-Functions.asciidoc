@@ -82,3 +82,12 @@ Function<Employee, Character>  getFistLetter     = getName.andThen(getFirstLette
 
 
 
+.
+[source, java]
+----
+Comparator<Employee>             byName          = Comparator.comparing(Employee::getName);
+Comparator<Employee>             bySalary        = Comparator.comparingInt(Employee::getName);
+
+Function<Employee, Character>  getFistLetter     = getName.andThen(getFirstLetter);
+----
+
