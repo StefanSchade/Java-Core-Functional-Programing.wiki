@@ -10,8 +10,6 @@ found link:https://docs.oracle.com/javase/8/docs/api/java/util/function/package-
 
 === Example 2: Implementing Functional Interface "Function"
 
- Introducing The "Function" FI: (Similar to mathematical function from set S to set T)
-
 .The Functional Interface "Function" is similar to mathematical function from Set S to Set T
 [source, java]
 ----
