@@ -178,13 +178,13 @@ there are equivalent interfaces for
 .families of FI
 [options="header"]
 |====                
-|FI Family            | Int | Long | Double | Boolean | Function Type    | method
-|Supplier             |     |      |        |         | nothing -> T     | get
-|Consumer             |     |      |        |         | T -> nothing     | accept
-|Unary Operator       |     |      |        |         | T -> T           |
-|Binary Operator      |     |      |        |         | T, T -> T        |
-|Function             |     |      |        |         | S -> T           |
-|Predicate            |     |      |        |         | T -> boolean     | 
+|FI Family            | Int  | Long  | Double  | Boolean | Function Type    | method
+|Supplier             |  X   |  X    |   X     |         | nothing -> T     | get
+|Consumer             |  X   |  X    |   X     |         | T -> nothing     | accept
+|Unary Operator       |  X   |  X    |   X     |         | T -> T           |
+|Binary Operator      |  X   |  X    |   X     |         | T, T -> T        |
+|Function             |      |       |         |         | S -> T           |
+|Predicate            |  X   |  X    |   X     |  X      | T -> boolean     | 
 |====
 
 
