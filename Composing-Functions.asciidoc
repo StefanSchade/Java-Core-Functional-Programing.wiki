@@ -92,3 +92,6 @@ Comparator<Employee>    bySalary                = Comparator.comparingInt(Employ
 Comparator<Employee>    firstByNameThenBySalary = byName.thenComparing(bySalary);
 ----
 
+=== Concluding
+
+very intuitive
