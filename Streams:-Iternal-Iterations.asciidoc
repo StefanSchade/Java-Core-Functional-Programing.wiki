@@ -14,3 +14,15 @@ forEach
 meant to be chained
 
 example 
+
+
+=== types of Strems
+
+* ordered (encounter order)
+* unorderd 
+
+* sequential stream
+* parallel stream -> seamless parallelisation
+
+
+
