@@ -11,40 +11,52 @@
 
 === Interfaces
 
-* Fields
-  ** static final fields
+Interfaces define a contract and not implementation, they must be **implemented** to be instantiated. They provide neither behaviour nor state.
 
-* Methods
-  ** abstract methods
+==== Fields
+  * static final fields (The use of an interface to provide static constants is https://stackoverflow.com/questions/320588/interfaces-with-static-fields-in-java-for-sharing-constants[questionable])
+
+==== Methods
+
+  * method signatures
+  * concrete static methods allowed, these can not be overridden in the implementation
 
 === Abstract Classes
+  
+Similar to interfaces, abstract classes can not be instantiated, they must be **extended by a subclass** first, which also **implmenets** all abstract methods. They provide behaviour and state.
 
-* Fields
-  ** ...
+==== Fields
+  * instance fileds
+  * static fields
 
-* Methods
-  ** ...
+==== Methods
+  * instance methods
+  * static methods
 
 == After Java 8
 
 === Interfaces
 
-* Fields
-  ** static final fields
+Interfaces now provide behaviour via the default methods. Interfaces are still stateless and have no instance fields
 
-* Methods
-  ** default methods (instance methods implementation)
+==== Fields
+  * Still **no instance fields**
 
-=== Abstract Classes
-
-* Fields
-  ** ...
-
-* Methods
-  ** ...
+==== Methods
+  * default methods (concrete instance method with keyword `default`)
 
 === Functional Interface (FI) 
+
+==== Definition
+
+  * Any interface with a single abstract method
+  * static and default methods allowed
+
+==== Annotation
+
+New `@FunctionalInterface` Annotation in Java 8 
 
 
 === When to use Interfaces, When to use Abstract Classes
 
+When you need behaviour, use interface - when you need state as well, use abstract classes
