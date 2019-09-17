@@ -32,8 +32,7 @@ interface Callable<V> {
    V call();
 }
 ----
-
-* Use with the following method of ExecutorService interface
+ Use with ExecutorService interface
 
 == ActionListener
 
