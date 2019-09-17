@@ -7,8 +7,7 @@
 :caution-caption: :fire:
 :warning-caption: :warning:
 
-
-A number of interfaces in Java 7 were compatible with the definition of Functional Interfaces (i.e. single abstract method) introduced with Java 8 
+The new **Functional Interface definition** applies to a number of preexisting Java 7 interfaces:
 
 * Runnable -> Multithreading
 * Callable -> Multithreading
