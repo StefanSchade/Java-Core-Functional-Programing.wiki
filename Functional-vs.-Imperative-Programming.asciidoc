@@ -1,7 +1,9 @@
 :sectnums:
 :sectlinks:
 
-The main principle of Functional Programing is, not to use traditional loops as in imperative languages:
+= Imperative Programing
+
+
 
 .Imperative Implementation: stateful with loops and variables
 [source,java]
@@ -14,6 +16,12 @@ public static int statefulSumOfArrayEntries(int[] array) {
         return sum;
     }
 ----
+
+
+
+= Functional programing
+
+The main principle of Functional Programing is, not to use traditional loops as in imperative languages:
 
 .Functional Implementation by recursion: stateless, no loops
 [source,java]
@@ -42,4 +50,3 @@ Same imput always yields the same output
 * absence of side effects
 * referential transparency
 no state => no variables => no memory => no assignments => no loops
-
