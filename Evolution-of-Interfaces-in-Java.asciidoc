@@ -25,7 +25,7 @@
 * Methods
   ** ...
 
-== Before Java 8
+== After Java 8
 
 === Interfaces
 
