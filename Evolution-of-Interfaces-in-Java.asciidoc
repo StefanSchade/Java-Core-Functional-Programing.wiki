@@ -33,7 +33,7 @@
   ** static final fields
 
 * Methods
-  ** public static methods
+  ** default methods (instance methods implementation)
 
 === Abstract Classes
 
@@ -43,4 +43,8 @@
 * Methods
   ** ...
 
+=== Functional Interface (FI) 
+
+
 === When to use Interfaces, When to use Abstract Classes
+
