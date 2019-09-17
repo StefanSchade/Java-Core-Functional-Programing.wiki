@@ -25,7 +25,6 @@ The new **Functional Interface definition** applies to a number of preexisting J
 * Represents the body of a thread returning a value
 * parametric / generic interface
 
-.
 [source, java]
 ----
 interface Callable<V> {
