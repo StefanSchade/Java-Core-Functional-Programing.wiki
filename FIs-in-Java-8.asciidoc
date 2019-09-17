@@ -50,6 +50,7 @@ The Functional Interfaces are grouped into the following families
 
 == Function
 
+* abstract method: **apply**
 * type transformer from T to R
 * Used in Map operations of Streams
 * https://docs.oracle.com/javase/8/docs/api/java/util/function/Function.html[Javadoc Oracle]
