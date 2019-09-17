@@ -1,3 +1,14 @@
+:sectnums:
+:sectlinks:
+
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+
+== Table of Contents
+
 == Imperative Programing
 
 This is the oldest programming paradigma (ALGOL, Fortran, Pascal, Ada, PL/I, Cobol, C, Assembly Languages). Following this paradigma, programming a computer is the process of passing a sequence of instructions (i.e. algorithm) to a machine for a rather mechanical execution. It is characterized by:
