@@ -17,7 +17,7 @@
 == Families
 
 .families of FI
-[options="header"]
+[options="header",cols="1,1,1"]
 |====                
 |FI Family            | Function Type    | method
 |Supplier             | nothing -> T     | get
