@@ -4,14 +4,11 @@ Oracle's specification of the interfaces can be
 found link:https://docs.oracle.com/javase/8/docs/api/java/util/function/package-summary.html[here]
 
 
-
-== Java 8
-
 * over 40 new Functional Interfaces
 * 6 families
 * meant to be targets for lambda expressions, ready to use
 
-=== Families
+== Families
 
 .families of FI
 [options="header"]
@@ -25,7 +22,7 @@ found link:https://docs.oracle.com/javase/8/docs/api/java/util/function/package-
 |Predicate            | T -> boolean     | 
 |====
 
-==== Consumer &  Supplier
+=== Consumer &  Supplier
 
 see lazy evaluation
 
@@ -41,13 +38,13 @@ see lazy evaluation
 * especially useful in **reduce operations in streams**
 
 
-==== Function
+=== Function
 
 * Object Transformer from one type T to one type R
 * Used in Map operations of Streams
 
 
-=== Example 2: Implementing Functional Interface "Function"
+== Example 2: Implementing Functional Interface "Function"
 
 .The Functional Interface "Function" is similar to mathematical function from Set S to Set T
 [source, java]
@@ -58,7 +55,7 @@ interface Function<S,T> {
 }
 ----
 
-=== Example: Key extractor
+== Example: Key extractor
 
 . extraction of the `name` field from `Employee` class for comparison
 [source, java]
@@ -69,7 +66,7 @@ Comparator<Employee> byName = Comparator.comparing(e->e.getName());
 see method references example
 
 
-==== Predicate
+=== Predicate
 
 Interfaces were already introduces
 
