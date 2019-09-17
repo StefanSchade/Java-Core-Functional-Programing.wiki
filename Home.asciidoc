@@ -1,6 +1,6 @@
 = Table of Contents
 
-* https://github.com/StefanSchade/Java-Core-Functional-Programing/wiki/Programming-ParadigmasProgramming Paradigmas]
+* https://github.com/StefanSchade/Java-Core-Functional-Programing/wiki/Programming-Paradigmas[Programming Paradigmas]
 * https://github.com/StefanSchade/Java-Core-Functional-Programing/wiki/Functional-Languages[Other Functional Languages]
 * https://github.com/StefanSchade/Java-Core-Functional-Programing/wiki/Lambda-Expressions[Lambda Expressions]
 * https://github.com/StefanSchade/Java-Core-Functional-Programing/wiki/Method-References[Method References]
