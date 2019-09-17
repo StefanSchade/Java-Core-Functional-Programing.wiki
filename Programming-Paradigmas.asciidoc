@@ -3,9 +3,15 @@
 
 = Imperative Programing
 
+This is the oldest programming paradigma (ALGOL, Fortran, Pascal, Ada, PL/I, Cobol, C, Assembly Languages). Following this paradigma, programming a computer is the process of passing a sequence of instructions (i.e. algorithm) to a machine for a rather mechanical execution. It is characterized by:
 
+* A sequence of comands
+* Control structures
+* Stateful implmenetation
 
-.Imperative Implementation: stateful with loops and variables
+Traditionally, Java follows this paradigma as do most of the traditional OOP languages.
+
+.Example of an imperative Implementation: stateful with loops and variables
 [source,java]
 ----
 public static int statefulSumOfArrayEntries(int[] array) {
@@ -17,9 +23,13 @@ public static int statefulSumOfArrayEntries(int[] array) {
     }
 ----
 
-ABC
+= Declarative Programming
 
-= Functional programing
+A declarative program consists of a description of the expected result rather than the algorithm to obtian it. A prominent example is the database query langage SQL
+
+== Functional programing
+
+This is a special subtype of declarative programming. 
 
 The main principle of Functional Programing is, not to use traditional loops as in imperative languages:
 
