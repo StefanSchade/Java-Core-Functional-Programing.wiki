@@ -52,6 +52,8 @@ Interfaces now provide behaviour via the default methods. Interfaces are still s
   * Any interface with a single abstract method
   * static and default methods allowed
 
+  * If the interface is meant to be instantiated by stateless classes, it is called **a pure Functional Interface** (e.g. Comparator)
+
 ==== Annotation
 
 New `@FunctionalInterface` Annotation in Java 8 
