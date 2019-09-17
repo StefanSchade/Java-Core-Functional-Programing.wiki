@@ -16,41 +16,46 @@
 
 == Families
 
+The Functional Interfaces are grouped into the following families
+
 .families of FI
-[options="header",cols="1,1,1"]
+[options="header"]
 |====                
-|FI Family            | Function Type    | method
-|Supplier             | nothing -> T     | get
-|Consumer             | T -> nothing     | accept
-|Unary Operator       | T -> T           |
-|Binary Operator      | T, T -> T        |
-|Function             | S -> T           |
-|Predicate            | T -> boolean     | 
+|FI Family            | Function Type    
+|Supplier             | nothing -> T      
+|Consumer             | T -> nothing      
+|Unary Operator       | T -> T           
+|Binary Operator      | T, T -> T        
+|Function             | S -> T           
+|Predicate            | T -> boolean      
 |====
 
-=== Consumer &  Supplier
+===  Supplier
 
-see lazy evaluation
+* abstract method: **get**
 
-==== Unary Operator
+=== Consumer 
 
-* Object updater/ modifier 
-* preserves type
-* You pass it to a List to modify each object
+* abstract method: **accept**
 
-==== Binary Operator
+=== Unary Operator
 
-* Operation between 2 Objects returning type
+* abstract method: **apply**
+* modifies / transforms object(s) while preserving type
+* pass it to a `List` to modify each object
+
+=== Binary Operator
+
+* abstract method: **apply**
+* Operation between 2 Objects preserving type
 * especially useful in **reduce operations in streams**
-
 
 === Function
 
-* Object Transformer from one type T to one type R
+* type transformer from T to R
 * Used in Map operations of Streams
 
-
-== Example 2: Implementing Functional Interface "Function"
+==== Example 2: Implementing Functional Interface "Function"
 
 .The Functional Interface "Function" is similar to mathematical function from Set S to Set T
 [source, java]
@@ -61,7 +66,7 @@ interface Function<S,T> {
 }
 ----
 
-== Example: Key extractor
+==== Example: Key extractor
 
 . extraction of the `name` field from `Employee` class for comparison
 [source, java]
