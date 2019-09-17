@@ -9,8 +9,8 @@
 
 The new **Functional Interface definition** applies to a number of preexisting Java 7 interfaces:
 
-* Runnable -> Multithreading
-* Callable -> Multithreading
+* #runnable[Runnable]
+* Callable -> #1-runnable[Multithreading]
 * ActionListener -> Multithreading
 * Comparable
 * Comparator
