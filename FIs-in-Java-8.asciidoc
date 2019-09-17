@@ -7,14 +7,12 @@
 :caution-caption: :fire:
 :warning-caption: :warning:
 
-== New package `java.util.function` in Java 8
+The new package `java.util.function` in Java 8
 
 * collects over 40 new Functional Interfaces (FIs)
 * FIs grouped into 6 families
 * FIs meant to be targets for lambda expressions
 * link:https://docs.oracle.com/javase/8/docs/api/java/util/function/package-summary.html[Oracle's specification]
-
-== Families
 
 The Functional Interfaces are grouped into the following families
 
@@ -30,27 +28,27 @@ The Functional Interfaces are grouped into the following families
 |Predicate            | T -> boolean      
 |====
 
-===  Supplier
+==  Supplier
 
 * abstract method: **get**
 
-=== Consumer 
+== Consumer 
 
 * abstract method: **accept**
 
-=== Unary Operator
+== Unary Operator
 
 * abstract method: **apply**
 * modifies / transforms object(s) while preserving type
 * pass it to a `List` to modify each object
 
-=== Binary Operator
+== Binary Operator
 
 * abstract method: **apply**
 * Operation between 2 Objects preserving type
 * especially useful in **reduce operations in streams**
 
-=== Function
+== Function
 
 * type transformer from T to R
 * Used in Map operations of Streams
@@ -77,9 +75,7 @@ Comparator<Employee> byName = Comparator.comparing(e->e.getName());
 see method references example
 
 
-=== Predicate
-
-Interfaces were already introduces
+== Predicate
 
 * Represents a property that some objects have
 * use with the following method of Interface Collection<T>
