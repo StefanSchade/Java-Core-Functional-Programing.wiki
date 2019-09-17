@@ -1,1 +1,81 @@
+= Functional Interfaces for primitive Type
+
+To avoid performance impact of autoboxing, there are interfaces dedicated to the primitive types
+avoid overhead of WrapperClasses
+
+* int, long, double
+* in one case boolean
+
+Example:
+
+.
+[source, java]
+----
+interface IntBinaryOperator {
+    int applyAsInt(int a, int b)
+}
+
 ...
+
+IntBinaryOperator sum = (a,b) -> a + b;
+----
+
+there are equivalent interfaces for
+
+* long
+* double
+
+=== Overview
+
+
+
+.family Menbers name of the interface Type+Family e.g. INTSupplier
+[options="header"]
+|====                
+|FI Family            | Int  | Long  | Double  | Boolean | Function Type    | method
+|Supplier             |  X   |  X    |   X     |   X     | nothing -> T     | get
+|Consumer             |  X   |  X    |   X     |         | T -> nothing     | accept
+|Unary Operator       |  X   |  X    |   X     |         | T -> T           |
+|Binary Operator      |  X   |  X    |   X     |         | T, T -> T        |
+|Function             |      |       |         |         | S -> T           |
+|Predicate            |  X   |  X    |   X     |         | T -> boolean     | 
+|====
+
+* family Menbers name of the interface Type+Family e.g. INTSupplier
+* Don't get confused by initial Capital letter, we are talking about primitive types
+* Special situation for Functional Interface, we have 2 Types (s and T)
+
+Special case function, we have 4 Type Parameters 
+
+* S (from generic type)
+* T (to generic type)
+* X (from primitiv type)
+* Y (to primitive type)
+
+We have 
+
+* ToXFunction<T> type T -> X only target type is specialized
+* XToYFunction type X -> Y both type parameters are specialized
+
+We do not have IntToInt / LongToLongFunction -> These are the unary operators
+
+
+
+==== Special case BooleanSupplier
+
+.
+[source, java]
+----
+interface BoolanSupplier {
+    boolean getAsBoolean();
+}
+----
+
+Example Supplier of Random Booleans
+
+.
+[source, java]
+----
+final Random rand = new Random();
+BooleanSupplier randomBS = rand::nextBoolean;
+----
