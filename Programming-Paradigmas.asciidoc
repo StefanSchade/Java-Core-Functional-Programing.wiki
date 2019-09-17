@@ -1,4 +1,4 @@
-= Imperative Programing
+== Imperative Programing
 
 This is the oldest programming paradigma (ALGOL, Fortran, Pascal, Ada, PL/I, Cobol, C, Assembly Languages). Following this paradigma, programming a computer is the process of passing a sequence of instructions (i.e. algorithm) to a machine for a rather mechanical execution. It is characterized by:
 
@@ -20,7 +20,7 @@ public static int statefulSumOfArrayEntries(int[] array) {
     }
 ----
 
-= Declarative Programming
+== Declarative Programming
 
 A declarative program consists of a description of the expected result rather than the algorithm to obtian it. A prominent example is the database query langage SQL
 
