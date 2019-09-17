@@ -147,7 +147,7 @@ The JVM implementation is different for lambdas that for inner classes. There ar
 
 == Why Lambdas should not have multiple lines
 
-(VenSub2018 44:50)
+https://developer.ibm.com/articles/j-java8idioms6/[see this blog]
 
 no curly braces antipattern
 
