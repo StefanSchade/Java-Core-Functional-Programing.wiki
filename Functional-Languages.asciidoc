@@ -51,12 +51,12 @@ modern family member F# (Microsoft .NET, multi-paradigm i.e. not just functional
 === Erlang based software and its use
 
 * ejabberd Server
-** Facebook
-** GMX
+  ** Facebook
+  ** GMX
 * Mnesia - distributed database system
-**..
+  **..
 * SimpleDB
-** AWS
+  ** AWS
 
 also:
 
