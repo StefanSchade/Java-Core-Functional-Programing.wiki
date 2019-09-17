@@ -17,7 +17,7 @@ public static int statefulSumOfArrayEntries(int[] array) {
     }
 ----
 
-
+ABC
 
 = Functional programing
 
