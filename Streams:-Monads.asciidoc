@@ -1,1 +1,32 @@
-https://www.youtube.com/watch?v=xxRi5m5mybQ
+https://www.youtube.com/watch?v=Nq-q2USYetQ
+https://www.youtube.com/watch?v=7xmYgxmhx8M
+https://www.youtube.com/watch?v=t1e8gqXLbsU
+
+A monat is the minimal amount of structure needed to overload function composition in a way that "performs an extra computation on the intermediate value" 
+
+[source, java] 
+----
+Int f(Int x) {
+
+   return y;
+}
+
+Int g(Int y) {
+
+  return z;
+}
+
+Int compose(int input) {
+ return g(f(input));
+}
+----
+
+
+You might want to
+
+* Log each function call + input to a string
+* Pass around a token
+* If **f** throws an exception, return it instead of running **g**
+
+
+
