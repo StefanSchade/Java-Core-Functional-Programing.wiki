@@ -7,7 +7,7 @@
 * https://github.com/StefanSchade/Java-Core-Functional-Programing/wiki/Evolution-of-Interfaces-in-Java[Evolution of Interfaces in Java]
 * https://github.com/StefanSchade/Java-Core-Functional-Programing/wiki/FIs-in-Java-7[Functional Interfaces in Java 7]
 * https://github.com/StefanSchade/Java-Core-Functional-Programing/wiki/FIs-in-Java-8[Functional Interfaces in Java 8]
-* https://github.com/StefanSchade/Java-Core-Functional-Programing/wiki//FIs-for-Primitive-Types[Functional Interfaces: Primitive Types]
+* https://github.com/StefanSchade/Java-Core-Functional-Programing/wiki/FIs-for-Primitive-Types[Functional Interfaces: Primitive Types]
 * https://github.com/StefanSchade/Java-Core-Functional-Programing/wiki/Composing-Functions[Composing Functions]
 * https://github.com/StefanSchade/Java-Core-Functional-Programing/wiki/Streams:-Iternal-Iterations[Streams: Internal Iterations]
 * https://github.com/StefanSchade/Java-Core-Functional-Programing/wiki/Streams:-Monads[Streams: Monads]
