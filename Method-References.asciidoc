@@ -7,9 +7,7 @@
 :caution-caption: :fire:
 :warning-caption: :warning:
 
-== Method References
-
-=== Introducing MR by example
+== Introducing MR by example
 
 Method references can replace lambdas in the most simple cases (glue code)
 
@@ -20,7 +18,7 @@ Using internal iteration on a `Collection`
 List<Integer> numbers = Arrays.asList(1, 2, 3, 4, 5, 6, 7, 8, 9, 10);
 ----
 
-==== parameter argument for instance methods
+=== parameter argument for instance methods
 
 we can use a lambda to pass the elements to an instance method
 
@@ -36,7 +34,7 @@ Note `System.out` is an object, `println` is an instance method. Rewrite with me
 numbers.forEach(System.out::println);
 ----
 
-==== parameter argument for static methods
+=== parameter argument for static methods
 
 We can also pass the value to a **static method** using a lambda expression
 
@@ -83,7 +81,7 @@ So now we did use a method reference to replace a lambda call on a **static meth
 
 IMPORTANT: Syntax  for static and  instance method reference is the same, you have to know the library
 
-==== pararameter target for method
+=== pararameter target for method
 
 [source,java]
 ----
@@ -97,7 +95,7 @@ Method references can not replace lambdas
 * If there is any processing of the parameter (add, double, call a function)
 * If there is any ambiguity of the method (`Integer::toString` -> overwritten, use `Integer::valueOf` instead)
 
-=== Theory
+== Theory
 
 .Method References in Java
 |====
@@ -150,4 +148,3 @@ ThreadSupplier s2 = Thread::currentThread;
 
 so it is possible to assign `Thread::currentThread` to different Types (Supplier<Thread>, ThreadSupplier) this
 illustrates that there is **no intrinsic type**.
-
