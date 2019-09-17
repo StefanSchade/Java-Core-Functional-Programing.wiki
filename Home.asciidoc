@@ -4,7 +4,7 @@
 * https://github.com/StefanSchade/Java-Core-Functional-Programing/wiki/Functional-Languages[Other Functional Languages]
 * https://github.com/StefanSchade/Java-Core-Functional-Programing/wiki/Lambda-Expressions[Lambda Expressions]
 * https://github.com/StefanSchade/Java-Core-Functional-Programing/wiki/Method-References[Method References]
-* https://github.com/StefanSchade/Java-Core-Functional-Programing/wiki/Functional-Interfaces[Functional Interfaces Basics]
+* https://github.com/StefanSchade/Java-Core-Functional-Programing/wiki/Functional-Interfaces-(FI)[Functional Interfaces Basics]
 * https://github.com/StefanSchade/Java-Core-Functional-Programing/wiki/FIs-in-Java-7[Functional Interfaces in Java 7]
 * https://github.com/StefanSchade/Java-Core-Functional-Programing/wiki/FIs-in-Java-8[Functional Interfaces in Java 8]
 * https://github.com/StefanSchade/Java-Core-Functional-Programing/wiki/Functional-Interfaces:-Primitive-Types[Functional Interfaces: Primitive Types]
