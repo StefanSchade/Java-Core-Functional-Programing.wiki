@@ -15,10 +15,6 @@ The new **Functional Interface definition** applies to a number of preexisting J
 * https://github.com/StefanSchade/Java-Core-Functional-Programing/wiki/FIs-in-Java-7#4-Comparable[Comparable]
 * https://github.com/StefanSchade/Java-Core-Functional-Programing/wiki/FIs-in-Java-7#5-Comparator[Comparator]
 
-
-of all these, only Comparator is a pure FI, i.e. it is intended to be implemented by stateless objects
-
-
 == Runnable
 
 * Represents the body of a new thread
@@ -56,5 +52,4 @@ interface Callable<V> {
 
 == Comparator
 
-* pure
-
+* only pure FI in this list
