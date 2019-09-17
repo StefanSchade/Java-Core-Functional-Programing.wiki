@@ -1,1 +1,55 @@
-...
+
+== Java 7
+
+A number of interfaces in Java 7 were compatible with the definition of Functional Interfaces (i.e. single abstract method) introduced with Java 8 
+
+* Runnable -> Multithreading
+* Callable -> Multithreading
+* ActionListener -> Multithreading
+* Comparable
+* Comparator
+
+of all these, only Comparator is a pure FI, i.e. it is intended to be implemented by stateless objects
+
+
+=== Runnable
+
+* Represents the body of a new thread
+* Use with following constructor `new Thread(Runnable runnable)`
+
+=== Callable
+
+* Represents the body of a thread returning a value
+* parametric / generic interface
+
+.
+[source, java]
+----
+interface Callable<V> {
+   V call();
+}
+----
+
+* Use with the following method of ExecutorService interface
+
+=== ActionListener
+
+* Represents Call-Back Function for a UI Event
+
+* Use with the following method of ExecutorService interface
+
+[source, java]
+----
+<V> Future<V> submit (Callable<V> task)
+----
+
+=== ActionListener
+
+=== Comparable
+
+* objects implementing this have to have instance fields (not a pure function)
+
+=== Comparator
+
+* pure
+
