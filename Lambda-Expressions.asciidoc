@@ -1,10 +1,11 @@
-ifdef::env-github[]
+:sectnums:
+:sectlinks:
+
 :tip-caption: :bulb:
 :note-caption: :information_source:
 :important-caption: :heavy_exclamation_mark:
 :caution-caption: :fire:
 :warning-caption: :warning:
-endif::[]
 
 == Table of Contents
 
@@ -13,8 +14,6 @@ endif::[]
 * <<#example-sorting-collections-with-cmparator,Example: Sorting Collections with Comparator>>
 * <<#why-lambdas-should-not-have-multiple-lines,Why Lambdas should not have multiple lines>>
 * <<#method-references,Method References>>
-* <<#,I>>
-* <<#,I>>
 
 == Fuctional Interface Implementation with Lambdas (Example Runnable)
 
