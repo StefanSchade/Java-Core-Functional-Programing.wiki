@@ -7,15 +7,12 @@
 :caution-caption: :fire:
 :warning-caption: :warning:
 
-in `java.util.function`
+== New package `java.util.function` in Java 8
 
-Oracle's specification of the interfaces can be
-found link:https://docs.oracle.com/javase/8/docs/api/java/util/function/package-summary.html[here]
-
-
-* over 40 new Functional Interfaces
-* 6 families
-* meant to be targets for lambda expressions, ready to use
+* collects over 40 new Functional Interfaces (FIs)
+* FIs grouped into 6 families
+* FIs meant to be targets for lambda expressions
+* link:https://docs.oracle.com/javase/8/docs/api/java/util/function/package-summary.html[Oracle's specification]
 
 == Families
 
