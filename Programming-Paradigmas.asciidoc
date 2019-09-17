@@ -26,6 +26,11 @@ public static int statefulSumOfArrayEntries(int[] array) {
 
 A declarative program consists of a description of the expected result rather than the algorithm to obtian it. A prominent example is the database query langage SQL
 
+Declarative Programming is a higher level of abstraction compared to imperative programming with the following benefits:
+
+* more efficient development process, as there is less code for a particular solution
+* more focused way to work, as the developer can concentrate on what rather than on how
+
 == Functional programing
 
 This is a special subtype of declarative programming. 
