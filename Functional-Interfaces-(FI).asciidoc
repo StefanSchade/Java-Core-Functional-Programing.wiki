@@ -9,5 +9,8 @@
 
 == Interfaces get a boost
 
+* Interfaces have always had public static final fields
+* In Java 9, they can also have public static methods
+
 
 
