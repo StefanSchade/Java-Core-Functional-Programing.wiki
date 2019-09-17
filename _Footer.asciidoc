@@ -26,7 +26,7 @@ https://www.udemy.com/user/dheerumundluru2/[(Dheeru Mundluru, Udemy)] 2019
 * https://docs.oracle.com/javase/tutorial/java/javaOO/methodreferences.html[Oracle's official tutorial on MethodReferences]
 * https://docs.oracle.com/javase/tutorial/java/javaOO/whentouse.html[Oracle's advice when to use lambdas and nested classes]
 * https://dzone.com/articles/whats-wrong-java-8-currying-vs[What's wrong with Java 8]
-
+* https://www.youtube.com/watch?v=xxRi5m5mybQ[Unlocking the magic of monads in Java 8] (Oleg Selajev 2016)
 ---
 
 _lectures in italics_, Blogs non-italic
