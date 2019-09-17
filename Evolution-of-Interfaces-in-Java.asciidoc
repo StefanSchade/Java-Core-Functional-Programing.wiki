@@ -7,10 +7,40 @@
 :caution-caption: :fire:
 :warning-caption: :warning:
 
-== Interfaces get a boost
+== Before Java 8
 
-* Interfaces have always had public static final fields
-* In Java 9, they can also have public static methods
+=== Interfaces
 
+* Fields
+  ** static final fields
 
+* Methods
+  ** abstract methods
 
+=== Abstract Classes
+
+* Fields
+  ** ...
+
+* Methods
+  ** ...
+
+== Before Java 8
+
+=== Interfaces
+
+* Fields
+  ** static final fields
+
+* Methods
+  ** public static methods
+
+=== Abstract Classes
+
+* Fields
+  ** ...
+
+* Methods
+  ** ...
+
+=== When to use Interfaces, When to use Abstract Classes
