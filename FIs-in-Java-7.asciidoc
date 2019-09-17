@@ -50,8 +50,6 @@ interface Callable<V> {
 <V> Future<V> submit (Callable<V> task)
 ----
 
-== ActionListener
-
 == Comparable
 
 * objects implementing this have to have instance fields (not a pure function)
