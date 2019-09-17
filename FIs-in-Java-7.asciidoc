@@ -15,6 +15,7 @@ The new **Functional Interface definition** applies to a number of preexisting J
 * Comparable
 * Comparator
 
+
 of all these, only Comparator is a pure FI, i.e. it is intended to be implemented by stateless objects
 
 
