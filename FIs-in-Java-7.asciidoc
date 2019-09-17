@@ -9,7 +9,7 @@
 
 The new **Functional Interface definition** applies to a number of preexisting Java 7 interfaces:
 
-* #runnable[Runnable]
+* https://github.com/StefanSchade/Java-Core-Functional-Programing/wiki/FIs-in-Java-7#1-runnable[Runnable]
 * Callable -> #1-runnable[Multithreading]
 * ActionListener -> Multithreading
 * Comparable
