@@ -9,6 +9,12 @@
 
 == Table of Contents
 
+others: 
+
+elm -> elm-ui
+ReasonML -> revery
+
+
 * <<#lambda-calculus,Lambda-Calculus>>
 * <<#lisp-1958,Lisp>>
 * <<#modern-derivative-languages,Scheme>>
@@ -35,7 +41,7 @@ in objects are functions in the mathematical sense
 === Modern Derivative Languages
 
 * Scheme
-* Closjure, 2007 (JVM Language)
+* Closjure, 2007 (JVM Language), used for Datomic
 
 == Haskell
 
