@@ -27,6 +27,7 @@ https://www.udemy.com/user/dheerumundluru2/[(Dheeru Mundluru, Udemy)] 2019
 * https://docs.oracle.com/javase/tutorial/java/javaOO/whentouse.html[Oracle's advice when to use lambdas and nested classes]
 * https://dzone.com/articles/whats-wrong-java-8-currying-vs[What's wrong with Java 8]
 * https://www.youtube.com/watch?v=xxRi5m5mybQ[_Unlocking the magic of monads in Java 8_] (Oleg Selajev 2016)
+* https://www.youtube.com/watch?v=QyJZzq0v7Z4[Why is not Functional Programming the Norm?] (https://www.youtube.com/channel/UC1lFJanm5Wp6IpNk-2C1Sxw[Metosin] 2019)
 
 ---
 
